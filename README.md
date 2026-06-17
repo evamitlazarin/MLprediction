@@ -1,53 +1,54 @@
-# 🍎 Projeto Python IA: Inteligência Artificial e Previsões
+# 🍎 Python AI Project: Artificial Intelligence and Predictions
 
-### Case: Score de Crédito dos Clientes
+### Case: Score Customer's credit
 
-Modelo de Machine Learning para prever automaticamente o score de crédito de clientes de um banco, classificando-os em três categorias: **Ruim (Poor)**, **OK (Standard)** e **Bom (Good)**.
+Machine Learning model to automatically predict the credit score of a bank's customers, classifying them into three categories: **Poor**, **Standard**, and **Good**.
 
-## 📋 Descrição
+## 📋 Description
 
-A partir de uma base com 100.000 registros de clientes e 25 colunas (idade, profissão, salário anual, número de empréstimos, dias de atraso, histórico de crédito, entre outros), o projeto treina e compara modelos de classificação para determinar a nota de crédito de novos clientes.
+Based on a database of 100,000 customer records and 25 columns (age, occupation, annual salary, number of loans, days overdue, credit history, among others), the project trains and compares classification models to determine the credit score of new customers.
 
-## 🛠️ Tecnologias
+## 🛠️ Tech
 
 - Python 3.11
 - pandas
 - scikit-learn
 
-## 📂 Estrutura
+## 📂 Structure
 
-- `inicial.ipynb` — notebook inicial do projeto
-- `MLprediction.ipynb` — pipeline completo de treino, avaliação e previsão
-- `clientes.csv` — base de dados de treino
-- `novos_clientes.csv` — clientes para previsão
+- `inicial.ipynb` — notebook start
+- `MLprediction.ipynb` — complete pipeline of trainning, eval and prediction
+- `clientes.csv` — data set to trainning
+- `novos_clientes.csv` — customers to prediction
 
-## 🔄 Passo a passo
+## 🔄 Steps
 
-1. **Entender o desafio** — definir o score de crédito dos clientes.
-2. **Importar a base de dados** com pandas.
-3. **Preparar os dados** — codificar colunas de texto (profissão, mix de crédito e comportamento de pagamento) com `LabelEncoder`.
-4. **Treinar a IA** — separar dados em treino/teste (70/30) e treinar dois modelos: `RandomForestClassifier` e `KNeighborsClassifier`.
-5. **Escolher o melhor modelo** — comparar acurácia.
-6. **Prever novos clientes** com o modelo escolhido.
+1. **Understanding the challenge** — defining customer credit scores.
+2. **Importing the database** using pandas.
+3. **Preparing the data** — encoding text columns (profession, credit mix, and payment behavior) with `LabelEncoder`.
+4. **Training the AI** — separating data into training/test sets (70/30) and training two models: `RandomForestClassifier` and `KNeighborsClassifier`.
+5. **Choosing the best model** — comparing accuracy.
+6. **Predicting new customers** with the chosen model.
 
-## 📊 Resultados
+## 📊 Output
 
-| Modelo | Acurácia |
+| Model | accuracy |
 |--------|----------|
 | Random Forest | ~0.83 |
 | KNN | ~0.74 |
 
-O **Random Forest** apresentou o melhor desempenho e foi escolhido para prever novos clientes.
+The **Random Forest** showed the best performance and was chosen to predict new customers.
 
-## ▶️ Como executar
+## ▶️ How to run
 
 ```bash
 pip install pandas scikit-learn
+
 ```
 
-Abra o `MLprediction.ipynb` em um ambiente Jupyter e execute as células em ordem.
+Open `MLprediction.ipynb` in a Jupyter environment and run the cells in order.
 
 ---
 
-**Autor:** I  
-**Data:** 10 de Janeiro de 2026
+**Author:** I 🍎 evamitlazarin
+**Date:** January 10, 2026
